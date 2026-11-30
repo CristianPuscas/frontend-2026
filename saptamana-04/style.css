@@ -1,0 +1,282 @@
+
+/* ===== RESET ===== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #263238;
+    background-color: #F6F7F2;
+}
+
+/* ===== NAVBAR ===== */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px 40px;
+    background-color: #263238;
+}
+
+.header h1 {
+    margin: 0;
+    color: #FFFFFF;
+    font-size: 24px;
+}
+
+.nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.nav a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.nav a:hover {
+    text-decoration: underline;
+}
+
+/* ===== MAIN ===== */
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+/* ===== HERO ===== */
+
+.hero {
+    padding: 40px 24px;
+    margin-bottom: 30px;
+    text-align: center;
+    background-color: #E8EAE4;
+    border-radius: 8px;
+}
+
+.hero h2 {
+    margin-top: 0;
+}
+
+/* ===== CARDS ===== */
+
+.cards {
+    display: flex;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    flex: 1 1 220px;
+    display: flex;
+    flex-direction: column;
+    padding: 24px;
+    background-color: #FFFFFF;
+    border: 1px solid #D4DCCF;
+    border-radius: 8px;
+}
+
+.card h2 {
+    margin-top: 0;
+    color: #263238;
+}
+
+.card p {
+    line-height: 1.6;
+}
+
+.card button {
+    margin-top: auto;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    background-color: #526B5D;
+    color: #FFFFFF;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* ===== PRICING ===== */
+
+.pricing {
+    padding: 60px 0;
+}
+
+.pricing-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.pricing-cards {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    gap: 24px;
+}
+
+.pricing-card {
+    flex: 1 1 250px;
+    display: flex;
+    flex-direction: column;
+    padding: 28px;
+    background-color: #FFFFFF;
+    border: 1px solid #D4DCCF;
+    border-radius: 8px;
+}
+
+.pricing-card h3 {
+    margin-top: 0;
+}
+
+.price {
+    font-size: 36px;
+    font-weight: 700;
+    color: #263238;
+}
+
+.price span {
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.pricing-card ul {
+    padding-left: 20px;
+    line-height: 2;
+}
+
+.pricing-card button {
+    margin-top: auto;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background-color: #526B5D;
+    color: #FFFFFF;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.featured {
+    border: 2px solid #526B5D;
+    background-color: #E8EAE4;
+}
+
+/* ===== FOOTER ===== */
+
+.footer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    padding: 40px;
+    background-color: #263238;
+    color: #FFFFFF;
+}
+
+.footer-column {
+    flex: 1 1 200px;
+}
+
+.footer-column h3 {
+    margin-top: 0;
+}
+
+.footer-column a {
+    display: block;
+    margin-bottom: 10px;
+    color: #D4DCCF;
+    text-decoration: none;
+}
+
+.footer-column a:hover {
+    text-decoration: underline;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 600px) {
+
+    .header {
+        flex-direction: column;
+        justify-content: center;
+        padding: 20px;
+    }
+
+    .nav {
+        justify-content: center;
+        gap: 12px 20px;
+    }
+
+    .hero {
+        padding: 30px 16px;
+    }
+
+    main {
+        padding: 20px 12px;
+    }
+
+    .footer {
+        padding: 30px 20px;
+    }
+}
+/* ===== HOVER EFFECTS ===== */
+
+/* Navbar */
+.nav a:hover {
+    color: #D4DCCF;
+    text-decoration: underline;
+}
+
+/* Card buttons */
+.card button:hover {
+    background-color: #263238;
+    transition: background-color 0.3s ease;
+}
+
+/* Pricing buttons */
+.pricing-card button:hover {
+    background-color: #263238;
+    transition: background-color 0.3s ease;
+}
+
+/* Footer links */
+.footer-column a:hover {
+    color: #FFFFFF;
+    text-decoration: underline;
+}
+
+/* ===== HOVER EFFECTS ===== */
+
+/* Navbar */
+.nav a:hover {
+    color: #D4DCCF;
+    text-decoration: underline;
+}
+
+/* Card buttons */
+.card button:hover {
+    background-color: #263238;
+    transition: background-color 0.3s ease;
+}
+
+/* Pricing buttons */
+.pricing-card button:hover {
+    background-color: #263238;
+    transition: background-color 0.3s ease;
+}
+
+/* Footer links */
+.footer-column a:hover {
+    color: #FFFFFF;
+    text-decoration: underline;
+}
